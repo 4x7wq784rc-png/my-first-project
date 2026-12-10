@@ -1191,7 +1191,7 @@
 },
 "SUUMO:21155851": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9998.0
 },
 "SUUMO:21156136": {
@@ -1783,6 +1783,11 @@
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
 "price_man": 13500.0
+},
+"SUUMO:21405997": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 19980.0
 },
 "SUUMO:21411286": {
 "first_seen": "2026-11-26",
@@ -2566,7 +2571,7 @@
 },
 "SUUMO:21608322": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8530.0
 },
 "SUUMO:21608536": {
@@ -3626,7 +3631,7 @@
 },
 "SUUMO:21808203": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-10",
 "price_man": 9240.0
 },
 "SUUMO:21808374": {
@@ -4156,7 +4161,7 @@
 },
 "SUUMO:21894960": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-11-28",
+"last_seen": "2026-12-10",
 "price_man": 8980.0
 },
 "SUUMO:21896828": {
@@ -4648,6 +4653,11 @@
 "first_seen": "2026-11-26",
 "last_seen": "2026-11-29",
 "price_man": 7590.0
+},
+"SUUMO:21956740": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 19800.0
 },
 "SUUMO:21956974": {
 "first_seen": "2026-11-26",
@@ -5552,7 +5562,7 @@
 "SUUMO:22069250": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 10680.0
+"price_man": 10300.0
 },
 "SUUMO:22070074": {
 "first_seen": "2026-11-26",
@@ -5613,6 +5623,11 @@
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
 "price_man": 7490.0
+},
+"SUUMO:22073965": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 19980.0
 },
 "SUUMO:22076135": {
 "first_seen": "2026-11-26",
@@ -6272,7 +6287,7 @@
 "SUUMO:22133499": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 8980.0
+"price_man": 7980.0
 },
 "SUUMO:22134296": {
 "first_seen": "2026-11-26",
@@ -6433,6 +6448,11 @@
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
 "price_man": 7380.0
+},
+"SUUMO:22146743": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 14780.0
 },
 "SUUMO:22146926": {
 "first_seen": "2026-11-26",
@@ -6622,7 +6642,7 @@
 "SUUMO:22165557": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 8980.0
+"price_man": 7980.0
 },
 "SUUMO:22165868": {
 "first_seen": "2026-11-26",
@@ -7704,6 +7724,11 @@
 "last_seen": "2026-12-10",
 "price_man": 7980.0
 },
+"SUUMO:22244775": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 7290.0
+},
 "SUUMO:22245338": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
@@ -8707,7 +8732,7 @@
 "SUUMO:22320420": {
 "first_seen": "2026-12-03",
 "last_seen": "2026-12-10",
-"price_man": 19800.0
+"price_man": 18500.0
 },
 "SUUMO:22322526": {
 "first_seen": "2026-12-04",
@@ -9478,6 +9503,26 @@
 "first_seen": "2026-12-10",
 "last_seen": "2026-12-10",
 "price_man": 6980.0
+},
+"SUUMO:22378573": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 11929.0
+},
+"SUUMO:22379325": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 19680.0
+},
+"SUUMO:22379380": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 14780.0
+},
+"SUUMO:22379876": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 9500.0
 },
 "SUUMO:72276152": {
 "first_seen": "2026-11-26",
@@ -10349,6 +10394,11 @@
 "last_seen": "2026-12-10",
 "price_man": 8790.0
 },
+"Yahoo!不動産:b0024904134": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 8790.0
+},
 "Yahoo!不動産:b0024909888": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
@@ -10817,7 +10867,7 @@
 "Yahoo!不動産:b0025133247": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 9990.0
+"price_man": 8000.0
 },
 "Yahoo!不動産:b0025135560": {
 "first_seen": "2026-11-26",
@@ -11062,7 +11112,7 @@
 "Yahoo!不動産:b0025213663": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 8480.0
+"price_man": 8980.0
 },
 "Yahoo!不動産:b0025224957": {
 "first_seen": "2026-11-26",
@@ -11341,7 +11391,7 @@
 },
 "Yahoo!不動産:b0025291061": {
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-05",
+"last_seen": "2026-12-10",
 "price_man": 10064.0
 },
 "Yahoo!不動産:b0025291334": {
@@ -11366,7 +11416,7 @@
 },
 "Yahoo!不動産:b0025291840": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4080.0
 },
 "Yahoo!不動産:b0025292005": {
@@ -11982,7 +12032,7 @@
 "Yahoo!不動産:b0025405194": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 5480.0
+"price_man": 4980.0
 },
 "Yahoo!不動産:b0025405457": {
 "first_seen": "2026-11-26",
@@ -13488,6 +13538,11 @@
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
 "price_man": 11340.0
+},
+"Yahoo!不動産:b0025579623": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 19800.0
 },
 "Yahoo!不動産:b0025580270": {
 "first_seen": "2026-11-26",
@@ -15527,17 +15582,17 @@
 "Yahoo!不動産:b0025776107": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 5830.0
+"price_man": 5530.0
 },
 "Yahoo!不動産:b0025776108": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 5830.0
+"price_man": 5530.0
 },
 "Yahoo!不動産:b0025776109": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 5830.0
+"price_man": 5530.0
 },
 "Yahoo!不動産:b0025778846": {
 "first_seen": "2026-12-06",
@@ -17324,6 +17379,46 @@
 "last_seen": "2026-12-10",
 "price_man": 5280.0
 },
+"Yahoo!不動産:b0025914041": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 6650.0
+},
+"Yahoo!不動産:b0025914489": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 8790.0
+},
+"Yahoo!不動産:b0025914490": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 7490.0
+},
+"Yahoo!不動産:b0025915269": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 7480.0
+},
+"Yahoo!不動産:b0025915903": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 10500.0
+},
+"Yahoo!不動産:b0025915904": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 11200.0
+},
+"Yahoo!不動産:b0025916103": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 12000.0
+},
+"Yahoo!不動産:b0025916132": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 7000.0
+},
 "オウチーノ:hn2451309": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
@@ -17847,7 +17942,7 @@
 "オウチーノ:n24231187": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 9990.0
+"price_man": 8000.0
 },
 "オウチーノ:n24239984": {
 "first_seen": "2026-11-26",
@@ -17867,7 +17962,7 @@
 "オウチーノ:n24242988": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 5699.0
+"price_man": 5500.0
 },
 "オウチーノ:n24242989": {
 "first_seen": "2026-11-26",
@@ -18112,7 +18207,7 @@
 "オウチーノ:n24549425": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 5280.0
+"price_man": 4980.0
 },
 "オウチーノ:n24549426": {
 "first_seen": "2026-11-26",
@@ -19302,7 +19397,7 @@
 "オウチーノ:n25028055": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 5430.0
+"price_man": 4930.0
 },
 "オウチーノ:n25028167": {
 "first_seen": "2026-11-26",
@@ -21677,7 +21772,7 @@
 "ノムコム:F98C4012": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 10800.0
+"price_man": 9880.0
 },
 "ノムコム:F98C7012": {
 "first_seen": "2026-11-26",
@@ -21949,10 +22044,20 @@
 "last_seen": "2026-12-10",
 "price_man": 5990.0
 },
+"ノムコム:QE670057": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 4810.0
+},
 "ノムコム:QF770029": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
 "price_man": 5780.0
+},
+"ノムコム:QF770042": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 8330.0
 },
 "ノムコム:R5472062": {
 "first_seen": "2026-11-26",
@@ -22027,7 +22132,7 @@
 "ノムコム:R5971643": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 9980.0
+"price_man": 8580.0
 },
 "ノムコム:R6171250": {
 "first_seen": "2026-11-26",
@@ -22361,7 +22466,7 @@
 },
 "ノムコム:R8270923": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-05",
+"last_seen": "2026-12-10",
 "price_man": 18500.0
 },
 "ノムコム:R8570325": {
@@ -22961,12 +23066,12 @@
 },
 "三井のリハウス:F06BEA0D": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6980.0
 },
 "三井のリハウス:F06BGA65": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9980.0
 },
 "三井のリハウス:F06BSA06": {
@@ -22976,12 +23081,12 @@
 },
 "三井のリハウス:F06BUA0A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6980.0
 },
 "三井のリハウス:F07BDA01": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16580.0
 },
 "三井のリハウス:F07BGA17": {
@@ -22996,47 +23101,47 @@
 },
 "三井のリハウス:F10BGA63": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9480.0
 },
 "三井のリハウス:F10BGA64": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11380.0
 },
 "三井のリハウス:F10BGA6B": {
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19900.0
 },
 "三井のリハウス:F10BTA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19800.0
 },
 "三井のリハウス:F10BTA1B": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 17700.0
 },
 "三井のリハウス:F227RA10": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7480.0
 },
 "三井のリハウス:F22AQA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 10980.0
 },
 "三井のリハウス:F22BGA98": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5700.0
 },
 "三井のリハウス:F22BGA99": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5820.0
 },
 "三井のリハウス:F22BGA9F": {
@@ -23046,57 +23151,57 @@
 },
 "三井のリハウス:F22BGAB4": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7999.0
 },
 "三井のリハウス:F22BGAD2": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6480.0
 },
 "三井のリハウス:F22BSA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 15480.0
 },
 "三井のリハウス:F22BUA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7380.0
 },
 "三井のリハウス:F23ABA08": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 12000.0
 },
 "三井のリハウス:F23ACA17": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 10600.0
 },
 "三井のリハウス:F23BDA1A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7480.0
 },
 "三井のリハウス:F23BEA16": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 2980.0
 },
 "三井のリハウス:F23BGA87": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6880.0
 },
 "三井のリハウス:F23BGAC5": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8195.0
 },
 "三井のリハウス:F23BGAC6": {
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19800.0
 },
 "三井のリハウス:F23BGB10": {
@@ -23111,202 +23216,202 @@
 },
 "三井のリハウス:F23BPA14": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 10000.0
 },
 "三井のリハウス:F23BRA19": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8900.0
 },
 "三井のリハウス:F23BTA17": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6580.0
 },
 "三井のリハウス:F23BTA19": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6980.0
 },
 "三井のリハウス:F23BUA0A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8980.0
 },
 "三井のリハウス:F23BUA1C": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11480.0
 },
 "三井のリハウス:F24BDA0E": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 17700.0
 },
 "三井のリハウス:F24BQA01": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19800.0
 },
 "三井のリハウス:F24BUA0A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 17300.0
 },
 "三井のリハウス:F24BUA12": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8000.0
 },
 "三井のリハウス:F25BRA16": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 3800.0
 },
 "三井のリハウス:F2BBGA58": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19800.0
 },
 "三井のリハウス:F31BRA20": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9680.0
 },
 "三井のリハウス:F34BDA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 10480.0
 },
 "三井のリハウス:F34BDA0E": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4500.0
 },
 "三井のリハウス:F34BDA0F": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 13500.0
 },
 "三井のリハウス:F34BSA0C": {
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9880.0
 },
 "三井のリハウス:F3FAQA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14500.0
 },
 "三井のリハウス:F3FAWA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 15800.0
 },
 "三井のリハウス:F3FAWA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19900.0
 },
 "三井のリハウス:F3FBEA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 13000.0
 },
 "三井のリハウス:F3FBFA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9880.0
 },
 "三井のリハウス:F3FBGA14": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16500.0
 },
 "三井のリハウス:F3FBGA15": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14800.0
 },
 "三井のリハウス:F3FBGA1E": {
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 18850.0
 },
 "三井のリハウス:F3FBQA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 15980.0
 },
 "三井のリハウス:F3FBQA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16500.0
 },
 "三井のリハウス:F3FBRA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 12900.0
 },
 "三井のリハウス:F3FBRA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 12330.0
 },
 "三井のリハウス:F3FBRA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14900.0
 },
 "三井のリハウス:F3FBSA01": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8300.0
 },
 "三井のリハウス:F3FBSA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16980.0
 },
 "三井のリハウス:F3FBSA12": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9200.0
 },
 "三井のリハウス:F3FBSA13": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16500.0
 },
 "三井のリハウス:F3FBUA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8895.0
 },
 "三井のリハウス:F41BDA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19800.0
 },
 "三井のリハウス:F42APA19": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 13800.0
 },
 "三井のリハウス:F42BRA16": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9180.0
 },
 "三井のリハウス:F54BEA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5480.0
 },
 "三井のリハウス:F54BEA0C": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11480.0
 },
 "三井のリハウス:F54BGA1F": {
@@ -23316,67 +23421,67 @@
 },
 "三井のリハウス:F54BGAD0": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6480.0
 },
 "三井のリハウス:F54BUA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5690.0
 },
 "三井のリハウス:F54BUA12": {
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7480.0
 },
 "三井のリハウス:F56ACA01": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 2380.0
 },
 "三井のリハウス:F56ADA0D": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4700.0
 },
 "三井のリハウス:F56APA11": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 15800.0
 },
 "三井のリハウス:F56BPA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9700.0
 },
 "三井のリハウス:F56BQA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4300.0
 },
 "三井のリハウス:F56BQA0A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7499.0
 },
 "三井のリハウス:F56BSA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 12880.0
 },
 "三井のリハウス:F56BSA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 3180.0
 },
 "三井のリハウス:F56BSA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 3580.0
 },
 "三井のリハウス:F56BSA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4980.0
 },
 "三井のリハウス:F56BUA03": {
@@ -23386,37 +23491,37 @@
 },
 "三井のリハウス:F56BUA0C": {
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5980.0
 },
 "三井のリハウス:F5GBGA25": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11300.0
 },
 "三井のリハウス:F6D7SA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8980.0
 },
 "三井のリハウス:F6DAFA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 13900.0
 },
 "三井のリハウス:F6DBBA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8700.0
 },
 "三井のリハウス:F6DBDA10": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4500.0
 },
 "三井のリハウス:F6DBEA0C": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 12980.0
 },
 "三井のリハウス:F6DBFA01": {
@@ -23426,12 +23531,12 @@
 },
 "三井のリハウス:F6DBFA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7500.0
 },
 "三井のリハウス:F6DBFA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8000.0
 },
 "三井のリハウス:F6DBQA09": {
@@ -23441,7 +23546,7 @@
 },
 "三井のリハウス:F6DBRA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 18500.0
 },
 "三井のリハウス:F6DBRA03": {
@@ -23451,62 +23556,62 @@
 },
 "三井のリハウス:F6DBRA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4800.0
 },
 "三井のリハウス:F6DBSA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11000.0
 },
 "三井のリハウス:F6DBSA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 13200.0
 },
 "三井のリハウス:F6DBSA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 3920.0
 },
 "三井のリハウス:F6DBUA01": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 12700.0
 },
 "三井のリハウス:F6DBUA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9120.0
 },
 "三井のリハウス:F6DBUA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9280.0
 },
 "三井のリハウス:F6DBUA06": {
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6780.0
 },
 "三井のリハウス:F71BCA0F": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 3580.0
 },
 "三井のリハウス:F71BPA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14300.0
 },
 "三井のリハウス:F71BRA19": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8900.0
 },
 "三井のリハウス:F71BUA1D": {
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5860.0
 },
 "三井のリハウス:F7D4FA0B": {
@@ -23516,22 +23621,22 @@
 },
 "三井のリハウス:F7DAUA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8980.0
 },
 "三井のリハウス:F7DAWA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14000.0
 },
 "三井のリハウス:F7DAWA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 18440.0
 },
 "三井のリハウス:F7DBAA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 18000.0
 },
 "三井のリハウス:F7DBDA03": {
@@ -23541,77 +23646,77 @@
 },
 "三井のリハウス:F7DBDA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19800.0
 },
 "三井のリハウス:F7DBDA0C": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 12500.0
 },
 "三井のリハウス:F7DBEA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14280.0
 },
 "三井のリハウス:F7DBFA17": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6980.0
 },
 "三井のリハウス:F7DBPA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 17900.0
 },
 "三井のリハウス:F7DBPA0A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11900.0
 },
 "三井のリハウス:F7DBPA0C": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 12980.0
 },
 "三井のリハウス:F7DBQA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16680.0
 },
 "三井のリハウス:F7DBQA0A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7980.0
 },
 "三井のリハウス:F7DBRA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5980.0
 },
 "三井のリハウス:F7DBRA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7980.0
 },
 "三井のリハウス:F7DBRA0D": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 13990.0
 },
 "三井のリハウス:F7DBSA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 10700.0
 },
 "三井のリハウス:F7DBSA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7700.0
 },
 "三井のリハウス:F7DBSA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14900.0
 },
 "三井のリハウス:F7DBSA06": {
@@ -23621,77 +23726,77 @@
 },
 "三井のリハウス:F7DBUA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14260.0
 },
 "三井のリハウス:F7DBUA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7980.0
 },
 "三井のリハウス:F7DBUA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 15980.0
 },
 "三井のリハウス:F7DBUA0A": {
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9480.0
 },
 "三井のリハウス:F7DBWA02": {
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 3980.0
 },
 "三井のリハウス:F7FAPA0B": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19880.0
 },
 "三井のリハウス:F7FAPA14": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4890.0
 },
 "三井のリハウス:F7FATA11": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 17480.0
 },
 "三井のリハウス:F7FBDA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6580.0
 },
 "三井のリハウス:F7FBGA3E": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 18980.0
 },
 "三井のリハウス:F8EBGA45": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19800.0
 },
 "三井のリハウス:F8EBGA49": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19300.0
 },
 "三井のリハウス:F8EBGA58": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16900.0
 },
 "三井のリハウス:F8EBGA59": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 18500.0
 },
 "三井のリハウス:F8EBGA67": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 15800.0
 },
 "三井のリハウス:F8EBGA76": {
@@ -23706,87 +23811,87 @@
 },
 "三井のリハウス:F8EBGAA4": {
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19800.0
 },
 "三井のリハウス:F9FBGA59": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6780.0
 },
 "三井のリハウス:F9FBGA5A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6980.0
 },
 "三井のリハウス:F9FBGA5C": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 17800.0
 },
 "三井のリハウス:F9FBGA8E": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 10980.0
 },
 "三井のリハウス:F9FBGA95": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7999.0
 },
 "三井のリハウス:F9FBGA98": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7480.0
 },
 "三井のリハウス:F9FBGA99": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8280.0
 },
 "三井のリハウス:F9FBGAA3": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14580.0
 },
 "三井のリハウス:F9FBGAAC": {
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8980.0
 },
 "三井のリハウス:FAIAWA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7980.0
 },
 "三井のリハウス:FAIBFA01": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6480.0
 },
 "三井のリハウス:FALBGA58": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6240.0
 },
 "三井のリハウス:FALBSA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11680.0
 },
 "三井のリハウス:FBHBFA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19800.0
 },
 "三井のリハウス:FBIBTA8D": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8980.0
 },
 "三井のリハウス:FE6BCA0A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4880.0
 },
 "三井のリハウス:FE6BRA03": {
@@ -23796,27 +23901,27 @@
 },
 "三井のリハウス:FE6BRA08": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9980.0
 },
 "三井のリハウス:FE6BRA0C": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6480.0
 },
 "三井のリハウス:FE6BSA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9280.0
 },
 "三井のリハウス:FE6BSA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6480.0
 },
 "三井のリハウス:FE6BSA10": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6480.0
 },
 "三井のリハウス:FE6BSA13": {
@@ -23826,62 +23931,62 @@
 },
 "三井のリハウス:FEC7EA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6200.0
 },
 "三井のリハウス:FECAFA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14000.0
 },
 "三井のリハウス:FECARA0B": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 10500.0
 },
 "三井のリハウス:FECBCA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8490.0
 },
 "三井のリハウス:FECBCA0F": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5800.0
 },
 "三井のリハウス:FECBFA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4980.0
 },
 "三井のリハウス:FECBGA90": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5230.0
 },
 "三井のリハウス:FECBGA96": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4950.0
 },
 "三井のリハウス:FECBGA97": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5080.0
 },
 "三井のリハウス:FECBGAC4": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9880.0
 },
 "三井のリハウス:FECBPA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9180.0
 },
 "三井のリハウス:FECBSA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 3980.0
 },
 "三井のリハウス:FED7FA0C": {
@@ -23891,77 +23996,77 @@
 },
 "三井のリハウス:FEDARA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 13380.0
 },
 "三井のリハウス:FEDAUA01": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16800.0
 },
 "三井のリハウス:FEDBGA51": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 17980.0
 },
 "三井のリハウス:FEDBQA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9600.0
 },
 "三井のリハウス:FEDBQA08": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9500.0
 },
 "三井のリハウス:FEDBQA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9800.0
 },
 "三井のリハウス:FEDBRA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 10500.0
 },
 "三井のリハウス:FEDBSA08": {
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 10500.0
 },
 "三井のリハウス:FEDBSA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11480.0
 },
 "三井のリハウス:FEDBUA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5980.0
 },
 "三井のリハウス:FEGBSA0B": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6480.0
 },
 "三井のリハウス:FEGBUA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7980.0
 },
 "三井のリハウス:FEGBUA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11800.0
 },
 "三井のリハウス:FJTBGA1B": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14999.0
 },
 "三井のリハウス:FK54TA0E": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8800.0
 },
 "三井のリハウス:FK5AGA9D": {
@@ -23976,102 +24081,102 @@
 },
 "三井のリハウス:FK5BEA17": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16980.0
 },
 "三井のリハウス:FK5BFA0D": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8480.0
 },
 "三井のリハウス:FK5BGAA7": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8800.0
 },
 "三井のリハウス:FK5BGAA8": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9000.0
 },
 "三井のリハウス:FK5BGAA9": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9200.0
 },
 "三井のリハウス:FK5BGABA": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
-"price_man": 17580.0
+"last_seen": "2026-12-10",
+"price_man": 16800.0
 },
 "三井のリハウス:FK5BGAE7": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6300.0
 },
 "三井のリハウス:FK5BGAE8": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7500.0
 },
 "三井のリハウス:FK5BGB05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8200.0
 },
 "三井のリハウス:FK5BGB06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7100.0
 },
 "三井のリハウス:FK5BGB33": {
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-09",
-"price_man": 9980.0
+"last_seen": "2026-12-10",
+"price_man": 8580.0
 },
 "三井のリハウス:FK5BRA01": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11800.0
 },
 "三井のリハウス:FK5BRA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6280.0
 },
 "三井のリハウス:FK5BRA12": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9100.0
 },
 "三井のリハウス:FK5BRA21": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11800.0
 },
 "三井のリハウス:FK5BSA27": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8280.0
 },
 "三井のリハウス:FK5BSA28": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8180.0
 },
 "三井のリハウス:FK5BTA08": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 13980.0
 },
 "三井のリハウス:FK5BTA0A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11990.0
 },
 "三井のリハウス:FK5BUA0F": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9980.0
 },
 "三井のリハウス:FKDBSA02": {
@@ -24081,67 +24186,67 @@
 },
 "三井のリハウス:FKDBSA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4380.0
 },
 "三井のリハウス:FKDBSA0C": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5398.0
 },
 "三井のリハウス:FKDBUA08": {
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7780.0
 },
 "三井のリハウス:FKDBUA0A": {
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5980.0
 },
 "三井のリハウス:FKJAUA0D": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9900.0
 },
 "三井のリハウス:FKJBGA82": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6990.0
 },
 "三井のリハウス:FKJBGA83": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6990.0
 },
 "三井のリハウス:FKJBGA84": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7190.0
 },
 "三井のリハウス:FKJBGA9A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9780.0
 },
 "三井のリハウス:FKJBGA9B": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9780.0
 },
 "三井のリハウス:FKJBPA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11800.0
 },
 "三井のリハウス:FKJBPA0A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7980.0
 },
 "三井のリハウス:FKJBPA14": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7200.0
 },
 "三井のリハウス:FKJBPA16": {
@@ -24156,32 +24261,32 @@
 },
 "三井のリハウス:FKJBSA17": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8280.0
 },
 "三井のリハウス:FKJBSA18": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8090.0
 },
 "三井のリハウス:FKJBUA0F": {
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11780.0
 },
 "三井のリハウス:FKKBUA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11300.0
 },
 "三井のリハウス:FLBBRA0A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8240.0
 },
 "三井のリハウス:FLBBSA08": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7980.0
 },
 "三井のリハウス:FLBBUA08": {
@@ -24191,52 +24296,52 @@
 },
 "三井のリハウス:FLBBUA09": {
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11000.0
 },
 "三井のリハウス:FLGASA01": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 12900.0
 },
 "三井のリハウス:FLGBDA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8680.0
 },
 "三井のリハウス:FLGBGA74": {
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7999.0
 },
 "三井のリハウス:FLGBPA11": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9800.0
 },
 "三井のリハウス:FLGBRA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16800.0
 },
 "三井のリハウス:FLGBRA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8950.0
 },
 "三井のリハウス:FLGBUA0A": {
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9680.0
 },
 "三井のリハウス:FLGBUA0E": {
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7300.0
 },
 "三井のリハウス:FLGBUA10": {
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7800.0
 },
 "三井のリハウス:FLMBFA02": {
@@ -24246,7 +24351,7 @@
 },
 "三井のリハウス:FLMBUA06": {
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-05",
+"last_seen": "2026-12-10",
 "price_man": 7980.0
 },
 "三井のリハウス:FLUBBA05": {
@@ -24256,57 +24361,57 @@
 },
 "三井のリハウス:FLWBGA37": {
 "first_seen": "2026-11-29",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9980.0
 },
 "三井のリハウス:FLWBRA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19800.0
 },
 "三井のリハウス:FLWBSA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11000.0
 },
 "三井のリハウス:FLWBUA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 13050.0
 },
 "三井のリハウス:FM5BGA85": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 10180.0
 },
 "三井のリハウス:FM5BQA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 13280.0
 },
 "三井のリハウス:FM5BSA01": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 3580.0
 },
 "三井のリハウス:FMFBBA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11500.0
 },
 "三井のリハウス:FMFBCA0B": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8480.0
 },
 "三井のリハウス:FMFBCA0E": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 3980.0
 },
 "三井のリハウス:FMFBUA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4780.0
 },
 "三井のリハウス:FMRBRA09": {
@@ -24316,162 +24421,162 @@
 },
 "三井のリハウス:FN5BFA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8060.0
 },
 "三井のリハウス:FN5BPA26": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 10800.0
 },
 "三井のリハウス:FN5BUA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7000.0
 },
 "三井のリハウス:FN67DA13": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4290.0
 },
 "三井のリハウス:FN6BBA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9480.0
 },
 "三井のリハウス:FN6BCA0F": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 13500.0
 },
 "三井のリハウス:FN6BCA13": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 15800.0
 },
 "三井のリハウス:FN6BRA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 2480.0
 },
 "三井のリハウス:FN6BRA17": {
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 12800.0
 },
 "三井のリハウス:FN6BRA19": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 12000.0
 },
 "三井のリハウス:FN6BRA22": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 15000.0
 },
 "三井のリハウス:FN6BUA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 15000.0
 },
 "三井のリハウス:FN6BUA21": {
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11980.0
 },
 "三井のリハウス:FP1BDA0B": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14500.0
 },
 "三井のリハウス:FP1BEA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7280.0
 },
 "三井のリハウス:FP1BGA29": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8100.0
 },
 "三井のリハウス:FP1BGA5E": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 15000.0
 },
 "三井のリハウス:FP1BGA70": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 10500.0
 },
 "三井のリハウス:FP1BGA74": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11200.0
 },
 "三井のリハウス:FP1BPA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11300.0
 },
 "三井のリハウス:FP1BPA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16800.0
 },
 "三井のリハウス:FP1BRA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11200.0
 },
 "三井のリハウス:FP1BUA07": {
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 13000.0
 },
 "三井のリハウス:FP1BWA02": {
 "first_seen": "2026-12-06",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 15500.0
 },
 "三井のリハウス:FP5BTA13": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16000.0
 },
 "三井のリハウス:FP6BSA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9980.0
 },
 "三井のリハウス:FP7BGAA4": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9780.0
 },
 "三井のリハウス:FP7BRA0D": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16800.0
 },
 "三井のリハウス:FP7BRA0E": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16800.0
 },
 "三井のリハウス:FP87SA12": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 2100.0
 },
 "三井のリハウス:FP8BSA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11980.0
 },
 "三井のリハウス:FP8BSA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11000.0
 },
 "三井のリハウス:FP8BSA0A": {
@@ -24481,52 +24586,52 @@
 },
 "三井のリハウス:FP8BUA1D": {
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11900.0
 },
 "三井のリハウス:FP9ARA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6240.0
 },
 "三井のリハウス:FP9BGA20": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8980.0
 },
 "三井のリハウス:FQ1ADA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11800.0
 },
 "三井のリハウス:FQ1AFA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9000.0
 },
 "三井のリハウス:FQ1AUA08": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 2490.0
 },
 "三井のリハウス:FQ1AWA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 3500.0
 },
 "三井のリハウス:FQ1BDA0E": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 2800.0
 },
 "三井のリハウス:FQ3BFA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 18000.0
 },
 "三井のリハウス:FQ3BPA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5000.0
 },
 "三井のリハウス:FQ3BPA14": {
@@ -24541,7 +24646,7 @@
 },
 "三井のリハウス:FQ3BSA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4380.0
 },
 "三井のリハウス:FQ3BSA18": {
@@ -24551,37 +24656,37 @@
 },
 "三井のリハウス:FQ3BWA07": {
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8900.0
 },
 "三井のリハウス:FQ8AAA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5980.0
 },
 "三井のリハウス:FQ8ARA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4480.0
 },
 "三井のリハウス:FQ8BBA0F": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5800.0
 },
 "三井のリハウス:FQ8BBA23": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11900.0
 },
 "三井のリハウス:FQ8BBA27": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 1300.0
 },
 "三井のリハウス:FQ8BPA0E": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 3280.0
 },
 "三井のリハウス:FQ8BQA0C": {
@@ -24591,77 +24696,77 @@
 },
 "三井のリハウス:FQ8BQA16": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 2180.0
 },
 "三井のリハウス:FQ8BQA1F": {
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11000.0
 },
 "三井のリハウス:FQ8BSA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 13000.0
 },
 "三井のリハウス:FQ8BSA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 13150.0
 },
 "三井のリハウス:FQ8BSA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 12850.0
 },
 "三井のリハウス:FQ8BSA0E": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5480.0
 },
 "三井のリハウス:FQ8BSA0F": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 15800.0
 },
 "三井のリハウス:FQ8BSA13": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9180.0
 },
 "三井のリハウス:FQ8BUA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11980.0
 },
 "三井のリハウス:FQ8BUA0D": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 10500.0
 },
 "三井のリハウス:FQ8BUA20": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6480.0
 },
 "三井のリハウス:FQNBEA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 15900.0
 },
 "三井のリハウス:FRMADA01": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9980.0
 },
 "三井のリハウス:FRMAWA0B": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14300.0
 },
 "三井のリハウス:FRNBEA08": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5980.0
 },
 "三井のリハウス:FRNBGA26": {
@@ -24681,77 +24786,77 @@
 },
 "三井のリハウス:FRNBPA04": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8290.0
 },
 "三井のリハウス:FRNBUA0D": {
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14800.0
 },
 "三井のリハウス:FS4BGA7E": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 4580.0
 },
 "三井のリハウス:FS4BGAE1": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19980.0
 },
 "三井のリハウス:FS4BSA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6880.0
 },
 "三井のリハウス:FS4BSA13": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 20000.0
 },
 "三井のリハウス:FSDBEA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 17980.0
 },
 "三井のリハウス:FSTBFA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16800.0
 },
 "三井のリハウス:FT6ASA0A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 8980.0
 },
 "三井のリハウス:FT6AWA03": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 5680.0
 },
 "三井のリハウス:FT6BBA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11480.0
 },
 "三井のリハウス:FT6BFA02": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9480.0
 },
 "三井のリハウス:FT6BGA42": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11880.0
 },
 "三井のリハウス:FT6BGA50": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11480.0
 },
 "三井のリハウス:FT6BGA5D": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7790.0
 },
 "三井のリハウス:FT6BGA6E": {
@@ -24761,27 +24866,27 @@
 },
 "三井のリハウス:FT6BPA06": {
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9950.0
 },
 "三井のリハウス:FT6BRA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 17800.0
 },
 "三井のリハウス:FT6BTA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11000.0
 },
 "三井のリハウス:FT6BTA0B": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11390.0
 },
 "三井のリハウス:FU1BPA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7480.0
 },
 "三井のリハウス:FU1BRA0C": {
@@ -24791,37 +24896,37 @@
 },
 "三井のリハウス:FU1BRA0E": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9790.0
 },
 "三井のリハウス:FU1BSA13": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 6480.0
 },
 "三井のリハウス:FU1BUA0A": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 19000.0
 },
 "三井のリハウス:FX3ASA09": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11380.0
 },
 "三井のリハウス:FX3BGA4F": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9590.0
 },
 "三井のリハウス:FX3BGA50": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9390.0
 },
 "三井のリハウス:FX3BGA51": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9690.0
 },
 "三井のリハウス:FX3BGA5B": {
@@ -24831,17 +24936,17 @@
 },
 "三井のリハウス:FX3BGA68": {
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11800.0
 },
 "三井のリハウス:FX3BSA0F": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 14900.0
 },
 "三井のリハウス:FX4BUA07": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7480.0
 },
 "三井のリハウス:FX4BUA0A": {
@@ -24851,32 +24956,32 @@
 },
 "三井のリハウス:FX4BUA0E": {
 "first_seen": "2026-11-29",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 9580.0
 },
 "三井のリハウス:FX4W7A0D": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 2950.0
 },
 "三井のリハウス:FXI4QA05": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 16500.0
 },
 "三井のリハウス:FZ2BUA02": {
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 11000.0
 },
 "三井のリハウス:FZQBSA06": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 15800.0
 },
 "三井のリハウス:FZRAUA12": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "price_man": 7980.0
 },
 "三井のリハウス:FZRBGA62": {
@@ -25166,8 +25271,8 @@
 },
 "三井住友トラスト不動産:G00631012": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-01",
-"price_man": 19900.0
+"last_seen": "2026-12-10",
+"price_man": 17500.0
 },
 "三井住友トラスト不動産:G00636359": {
 "first_seen": "2026-11-26",
@@ -26776,12 +26881,12 @@
 },
 "不動産投資連合隊:13154231": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-10",
 "price_man": 7800.0
 },
 "不動産投資連合隊:13154232": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-10",
 "price_man": 11000.0
 },
 "不動産投資連合隊:13154338": {
@@ -26791,7 +26896,7 @@
 },
 "不動産投資連合隊:13154339": {
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-10",
 "price_man": 10800.0
 },
 "不動産投資連合隊:13154393": {
@@ -27909,6 +28014,16 @@
 "last_seen": "2026-12-10",
 "price_man": 18700.0
 },
+"不動産投資連合隊:13200740": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 9800.0
+},
+"不動産投資連合隊:13200741": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"price_man": 10000.0
+},
 "住友不動産販売:130J1012": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
@@ -28667,7 +28782,7 @@
 "東急リバブル:C13264E41": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 8480.0
+"price_man": 7380.0
 },
 "東急リバブル:C13264M18": {
 "first_seen": "2026-11-26",
@@ -29432,7 +29547,7 @@
 "東急リバブル:C4826X387": {
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-10",
-"price_man": 16800.0
+"price_man": 15800.0
 },
 "東急リバブル:C4826X798": {
 "first_seen": "2026-11-26",
